@@ -1,4 +1,4 @@
-ReportNG – An AI Civic Reporting Platform
+ReportNG – An AI Assisted Civic Reporting Platform
 
 Pillar: Digital Inclusion
 
